@@ -1,0 +1,1 @@
+NO-GO — gate belum jalan; entry lotre atas keputusan eksplisit Hadi 26 Nov 15:11 WIB (submit C1 apa adanya), mock v1 62,50% di bawah bar 75%, bukan qualified. Submitter membalik ke GO setelah kit check 0 failed + Audit Gate v2 READY.
